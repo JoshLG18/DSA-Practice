@@ -10,3 +10,9 @@ Working through patterns in both Python and C++, topic by topic, easy → hard.
 | Arrays & Hashing | Group Anagrams | Medium | | | ✅ | 2026-08-28 | Solved cold |
 | Arrays & Hashing | Valid Anagram | Easy | | | ✅ | 2026-08-28 | Solved cold |
 | Arrays & Hashing | Product of Array Except Self | Medium | | | ✅ | 2026-08-28 | Solved with heavy debugging (first prefix/suffix pattern) |
+| Arrays & Hashing | Top K Frequent Elements | Medium | | | ✅ | 2026-09-10 | Solved with debugging |
+| Arrays & Hashing | Valid Sudoku | Medium | | | ✅ | 2026-09-10 | Solved with light guidance |
+| Two Pointers | Two Sum II - Input Array Is Sorted | Medium | | | ✅ | 2026-09-10 | Solved cold |
+| Arrays & Hashing | Majority Element | Easy | | | ✅ | 2026-09-10 | Solved cold, fast |
+| Arrays & Hashing | Longest Consecutive Sequence | Medium | | | ❌ | 2026-09-10 | Parked — skip/non-start not yet clicked, revisit in 2-3 weeks |
+| Arrays & Hashing | Subarray Sum Equals K | Medium | | | ❌ | 2026-09-10 | Parked — prefix sum concept not yet clicked, revisit in 2-3 weeks |
