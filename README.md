@@ -13,7 +13,8 @@ Working through patterns in both Python and C++, topic by topic, easy → hard.
 | Arrays & Hashing | Top K Frequent Elements | Medium | | | ✅ | 2026-09-10 | Solved with debugging |
 | Arrays & Hashing | Valid Sudoku | Medium | | | ✅ | 2026-09-10 | Solved with light guidance |
 | Two Pointers | Two Sum II - Input Array Is Sorted | Medium | | | ✅ | 2026-09-10 | Solved cold |
-| Two Pointers | 3Sum | Medium | | | ✅ | 2026-11-26 | Solved with heavy guidance — sort-first + inner-loop dedupe prompted; re-solve cold ~2026-12-03 |
+| Two Pointers | 3Sum | Medium | | | ✅ | 2026-11-26 | Solved with heavy guidance — sort-first + inner-loop dedupe prompted. Re-solved 2026-12-01 with debugging (traced out-of-bounds read and swapped pointer moves itself); re-solve cold ~2026-12-08 |
+| Two Pointers | Valid Palindrome | Easy | | | ✅ | 2026-12-01 | Solved cold (copy-and-compare, then in-place O(1) two-pointer version) |
 | Arrays & Hashing | Majority Element | Easy | | | ✅ | 2026-09-10 | Solved cold, fast |
 | Arrays & Hashing | Longest Consecutive Sequence | Medium | | | ❌ | 2026-09-10 | Parked — skip/non-start not yet clicked, revisit in 2-3 weeks |
 | Arrays & Hashing | Subarray Sum Equals K | Medium | | | ❌ | 2026-09-10 | Parked — prefix sum concept not yet clicked, revisit in 2-3 weeks |

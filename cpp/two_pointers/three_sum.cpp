@@ -5,50 +5,49 @@
 
 std::vector<std::vector<int>> three_sum(std::vector<int> nums) {
     std::vector<std::vector<int>> result;
-    std::vector<int> triplet;
+    int x;
     int left;
     int right;
+    std::vector<int> triplet;
 
-    // sort the list
+    // sort the vector nums
     sort(nums.begin(), nums.end());
-    std::cout << "sorted" << std::endl;
 
+    std::cout << nums[0] << std::endl;
 
-    // set the x value and remove it from the vector
-    for (int idx = 0; idx < nums.size(); idx++){
-        // set the pointers for this x
+    for (int idx = 0; idx < nums.size(); idx++) { // start at 1 as x will be  idx - 1
 
-        if (idx != 0) {
-            if (nums[idx] == nums[idx - 1]) {
-                        continue;
+        x = nums[idx];
+
+        if (idx != 0){
+            if (x == nums[idx - 1]){ // if the x is the same as last time skip as will have dupes
+                continue;
             }
         }
-        
-        std::cout << nums[idx] << std::endl;
 
         left = idx + 1;
         right = nums.size() - 1;
 
         while (left < right){
-            if (nums[left] + nums[right] == -nums[idx]) {
+            
+            triplet = {nums[left], nums[right], x};
 
-                triplet = {nums[left], nums[right], nums[idx]};
+            if ((nums[left] + nums[right]) == -x){
                 result.push_back(triplet);
-                right -=1;
-                left +=1;
-                while (nums[left] == nums[left - 1] && left < right){
-                    left +=1;
+                left++;
+                right--;
+
+                while ((nums[left] == nums[left - 1]) && left < right){
+                    left++;
                 }
 
-            } else if (nums[left] + nums[right] > -nums[idx]) {
-                right -=1;
-
+            } else if ((nums[left] + nums[right]) > -x){
+                right--;
             } else {
-                left +=1;
-
-                
+                left++;
             }
         }
+
     }
 
     return result;
