@@ -3,33 +3,32 @@
 
 std::vector<int> product(std::vector<int> nums){
 
-    // create the left and right arrays to fill
-    std::vector<int> right(nums.size());
-    right[nums.size() - 1] = 1;
+    std::vector<int> left_pass(nums.size());
+    std::vector<int> right_pass(nums.size());
+    std::vector<int> answer(nums.size());
 
-    std::vector<int> left(nums.size());
-    left[0] = 1;
+    left_pass[0] = 1;
+    right_pass[nums.size() - 1] = 1;
     
-    // product of all on the right
-    for (int idx = nums.size() - 2; idx >= 0; idx --){
-        int product = right[idx + 1] * nums[idx + 1];
 
-        right[idx]= product;
+    for (int idx = 1; idx < nums.size(); idx++){
+        left_pass[idx] = left_pass[idx - 1] * nums[idx - 1];
     }
 
-    // product of all on the left
-    for (int idx = 1; idx < nums.size(); idx ++){
-        int product = left[idx - 1] * nums[idx - 1];
-
-        left[idx] = product;
+    for (int idx = nums.size() - 2; idx >= 0; idx--){
+        right_pass[idx] = right_pass[idx + 1] * nums[idx + 1];
     }
 
-    // combine the arrays
-    for (int idx = 0; idx < nums.size(); idx ++) {
-        nums[idx] = left[idx] * right[idx];
+
+    // combine the vectors
+    for (int idx = 0; idx < nums.size(); idx++){
+        answer[idx] = left_pass[idx] * right_pass[idx];
     }
 
-    return nums;
+    std::cout << answer[0] << std::endl;
+
+
+    return answer;
 }
 
 

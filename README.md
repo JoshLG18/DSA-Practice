@@ -9,12 +9,13 @@ Working through patterns in both Python and C++, topic by topic, easy → hard.
 | Arrays & Hashing | Contains Duplicate | Easy | | | ✅ | 2026-08-28 | Solved cold |
 | Arrays & Hashing | Group Anagrams | Medium | | | ✅ | 2026-08-28 | Solved cold |
 | Arrays & Hashing | Valid Anagram | Easy | | | ✅ | 2026-08-28 | Solved cold |
-| Arrays & Hashing | Product of Array Except Self | Medium | | | ✅ | 2026-08-28 | Solved with heavy debugging (first prefix/suffix pattern) |
+| Arrays & Hashing | Product of Array Except Self | Medium | | | ✅ | 2026-08-28 | Solved with heavy debugging (first prefix/suffix pattern). Re-solved 2026-12-03 with a trace slip fixed (3 arrays, O(n) space); O(1)-space running-product idea reasoned then checked against the solution — re-solve O(1) version cold ~2026-12-10 |
 | Arrays & Hashing | Top K Frequent Elements | Medium | | | ✅ | 2026-09-10 | Solved with debugging |
 | Arrays & Hashing | Valid Sudoku | Medium | | | ✅ | 2026-09-10 | Solved with light guidance |
 | Two Pointers | Two Sum II - Input Array Is Sorted | Medium | | | ✅ | 2026-09-10 | Solved cold |
 | Two Pointers | 3Sum | Medium | | | ✅ | 2026-11-26 | Solved with heavy guidance — sort-first + inner-loop dedupe prompted. Re-solved 2026-12-01 with debugging (traced out-of-bounds read and swapped pointer moves itself); re-solve cold ~2026-12-08 |
 | Two Pointers | Valid Palindrome | Easy | | | ✅ | 2026-12-01 | Solved cold (copy-and-compare, then in-place O(1) two-pointer version) |
+| Two Pointers | Container With Most Water | Medium | | | ✅ | 2026-12-03 | Solved cold (about 16 min, no hints); shorter-pointer argument explained; re-solve ~2026-12-10 |
 | Arrays & Hashing | Majority Element | Easy | | | ✅ | 2026-09-10 | Solved cold, fast |
 | Arrays & Hashing | Longest Consecutive Sequence | Medium | | | ❌ | 2026-09-10 | Parked — skip/non-start not yet clicked, revisit in 2-3 weeks |
 | Arrays & Hashing | Subarray Sum Equals K | Medium | | | ❌ | 2026-09-10 | Parked — prefix sum concept not yet clicked, revisit in 2-3 weeks |
