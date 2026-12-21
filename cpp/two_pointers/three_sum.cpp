@@ -5,47 +5,50 @@
 
 std::vector<std::vector<int>> three_sum(std::vector<int> nums) {
     std::vector<std::vector<int>> result;
+
     int x;
-    int left;
-    int right;
     std::vector<int> triplet;
 
-    // sort the vector nums
+    // sort the vector - correct
     sort(nums.begin(), nums.end());
 
-    std::cout << nums[0] << std::endl;
+    // loop through all the x values - this gives the 1st of the 3
+    for (int idx = 0; idx < nums.size() - 1; idx++){
 
-    for (int idx = 0; idx < nums.size(); idx++) { // start at 1 as x will be  idx - 1
-
+        int left = idx + 1;
+        int right = nums.size() - 1;
         x = nums[idx];
 
+        std::cout << "x = " << x << std::endl;
+
+        // check if the x is the same as the last one as if so it can create dupes
         if (idx != 0){
-            if (x == nums[idx - 1]){ // if the x is the same as last time skip as will have dupes
+            if (x == nums[idx - 1]){
                 continue;
             }
         }
 
-        left = idx + 1;
-        right = nums.size() - 1;
-
         while (left < right){
-            
-            triplet = {nums[left], nums[right], x};
 
-            if ((nums[left] + nums[right]) == -x){
+            triplet = {x, nums[left], nums[right]};
+
+            if (nums[left] + nums[right] == -x) {
                 result.push_back(triplet);
-                left++;
-                right--;
 
-                while ((nums[left] == nums[left - 1]) && left < right){
+                while ((left < right) && (nums[left] == nums[left + 1])){
                     left++;
                 }
-
-            } else if ((nums[left] + nums[right]) > -x){
-                right--;
-            } else {
                 left++;
+                right--;
+                
+
+            } else if (nums[left] + nums[right] < -x){
+                left++;
+
+            } else {
+                right--;
             }
+
         }
 
     }
