@@ -22,6 +22,7 @@ Working through patterns in both Python and C++, topic by topic, easy → hard.
 | Linked Lists | Merge Two Sorted Lists | Easy | | | ✅ | 2026-12-31 | Solved with debugging (first submit 16 ms because a debug `cout << endl` was left in the loop; removed → 0 ms, beats 100%); splices nodes with head/tail, O(n+m) time, O(1) space; re-solve ~2027-01-07 |
 | Linked Lists | Linked List Cycle | Easy | | | ✅ | 2026-12-31 | Solved cold with a hash set (O(n) space); fast/slow pointers looked up, then rewritten cold from a blank file (O(1) space); re-solve fast/slow cold ~2027-01-03 |
 | Linked Lists | Reorder List | Medium | | | ✅ | 2026-12-31 | Solved cold with brute force (vector of node pointers + two pointers, about 35 min, no hints); O(n) time, O(n) space; O(1)-space version not attempted yet; re-solve brute force ~2027-01-07, then try O(1) |
+| Linked Lists | Middle of the Linked List | Easy | | | ✅ | 2026-12-31 | Solved cold (about 2 min, fast/slow pointers reused from Linked List Cycle), 0 ms on LeetCode; re-solve ~2027-01-07 |
 | Arrays & Hashing | Majority Element | Easy | | | ✅ | 2026-09-10 | Solved cold, fast |
 | Arrays & Hashing | Longest Consecutive Sequence | Medium | | | ❌ | 2026-09-10 | Parked — skip/non-start not yet clicked, revisit in 2-3 weeks |
 | Arrays & Hashing | Subarray Sum Equals K | Medium | | | ❌ | 2026-09-10 | Parked — prefix sum concept not yet clicked, revisit in 2-3 weeks |
